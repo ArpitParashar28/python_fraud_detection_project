@@ -16,7 +16,7 @@ It includes synthetic data, a Random Forest model, evaluation metrics, and visua
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>.git
+   git clone <https://github.com/ArpitParashar28/python_fraud_detection_project>.git
    cd python_fraud_detection_project
    ```
 
